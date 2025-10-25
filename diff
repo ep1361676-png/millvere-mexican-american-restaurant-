@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Millvere Mexican-American Restaurant</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #fffaf3;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #d32f2f;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background-color: #b71c1c;
+      text-align: center;
+      padding: 0.5rem 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .menu-section {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .menu-section h2 {
+      border-bottom: 3px solid #d32f2f;
+      padding-bottom: 0.5rem;
+      color: #b71c1c;
+      text-transform: uppercase;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px dashed #ccc;
+      padding: 0.5rem 0;
+    }
+
+    .menu-item h3 {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+
+    .menu-item p {
+      margin: 0;
+      font-style: italic;
+      color: #555;
+    }
+
+    footer {
+      background-color: #d32f2f;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      .menu-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .menu-item span {
+        margin-top: 0.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Millvere Mexican-American Restaurant</h1>
+    <p>Authentic flavors from both sides of the border 🇲🇽🇺🇸</p>
+  </header>
+
+  <nav>
+    <a href="#appetizers">Appetizers</a>
+    <a href="#main-courses">Main Dishes</a>
+    <a href="#desserts">Desserts</a>
+    <a href="#drinks">Drinks</a>
+  </nav>
+
+  <section class="menu-section" id="appetizers">
+    <h2>Appetizers</h2>
+    <div class="menu-item">
+      <h3>Chips & Guacamole</h3><span>$6.99</span>
+    </div>
+    <p>Fresh avocado dip served with homemade tortilla chips.</p>
+
+    <div class="menu-item">
+      <h3>Queso Fundido</h3><span>$7.99</span>
+    </div>
+    <p>Melted cheese with chorizo, served with warm tortillas.</p>
+  </section>
+
+  <section class="menu-section" id="main-courses">
+    <h2>Main Dishes</h2>
+    <div class="menu-item">
+      <h3>Chicken Enchiladas</h3><span>$12.99</span>
+    </div>
+    <p>Stuffed with shredded chicken and topped with red sauce and cheese.</p>
+
+    <div class="menu-item">
+      <h3>Texas Burger</h3><span>$13.99</span>
+    </div>
+    <p>Juicy grilled burger with spicy mayo, jalapeños, and cheddar cheese.</p>
+
+    <div class="menu-item">
+      <h3>Steak Fajitas</h3><span>$16.99</span>
+    </div>
+    <p>Served sizzling with peppers, onions, rice, and beans.</p>
+  </section>
+
+  <section class="menu-section" id="desserts">
+    <h2>Desserts</h2>
+    <div class="menu-item">
+      <h3>Churros</h3><span>$5.99</span>
+    </div>
+    <p>Golden fried pastries coated in cinnamon sugar, served with chocolate dip.</p>
+
+    <div class="menu-item">
+      <h3>Flan</h3><span>$4.99</span>
+    </div>
+    <p>Traditional caramel custard with a smooth creamy texture.</p>
+  </section>
+
+  <section class="menu-section" id="drinks">
+    <h2>Drinks</h2>
+    <div class="menu-item">
+      <h3>Horchata</h3><span>$3.50</span>
+    </div>
+    <p>Sweet rice milk flavored with cinnamon.</p>
+
+    <div class="menu-item">
+      <h3>Margarita</h3><span>$7.00</span>
+    </div>
+    <p>Classic tequila cocktail served on the rocks with lime.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Millvere Mexican-American Restaurant | All rights reserved</p>
+  </footer>
+</body>
+</html>
